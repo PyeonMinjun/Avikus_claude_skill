@@ -1,0 +1,11 @@
+{
+  "name": "work-log",
+  "description": "A/S 작업 내용을 자연어로 입력하면 Jira 칸반보드를 자동 조회해 Epic/Task에 반영하는 스킬. 비개발자가 읽기 쉬운 형태로 구조화하며, 최종 컨펌은 유저가 진행.",
+  "version": "1.0.0",
+  "author": {
+    "name": "minjunpyeon"
+  },
+  "license": "MIT",
+  "keywords": ["jira", "work-log", "as", "a/s", "task", "kanban", "notion"],
+  "skills": ["./skills/work-log"]
+}
